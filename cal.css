@@ -1,0 +1,25 @@
+#cal{
+    border: 1px solid rgb(189, 187, 187);
+    border-radius: 5px;
+    width: 200px;
+
+}
+
+#display{
+    margin: 10px;
+    width: 85%;
+    font-size: 30px;
+}
+
+.Button{
+    width: 45px;
+    height: 45px;
+    margin: 3px;
+
+}
+
+.button_c{
+    display: flex;
+    flex-wrap: wrap;
+    ;    justify-content: center;
+}
